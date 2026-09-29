@@ -10,8 +10,8 @@ I build applied AI agents for real-world coordination problems — mostly in spo
       <img src="https://raw.githubusercontent.com/R10ForTheWin/ai-agents/main/assets/artie.png" width="60">
     </td>
     <td>
-      <strong><a href="https://github.com/R10ForTheWin/artie">Artie</a></strong> &nbsp;·&nbsp; <a href="https://artie-production-1b13.up.railway.app">↗ Live</a><br>
-      AI coordination platform for a prone paddle crew training for the Catalina Classic
+      <strong><a href="https://github.com/R10ForTheWin/artie">Artie</a></strong> &nbsp;·&nbsp; <a href="https://artie-r10.up.railway.app">↗ Live</a><br>
+      Training log and race tracker for a prone paddle crew: reads Garmin screenshots with Claude, tracks mileage, records and race results
     </td>
   </tr>
   <tr>
@@ -29,7 +29,7 @@ I build applied AI agents for real-world coordination problems — mostly in spo
     </td>
     <td>
       <strong><a href="https://github.com/R10ForTheWin/reggie">Reggie</a></strong><br>
-      Mobile-first training management for swim teams
+      Registers swimmers for masters practices in one tap and tracks their yardage
     </td>
   </tr>
   <tr>
