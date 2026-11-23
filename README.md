@@ -66,6 +66,13 @@ I build applied AI agents for real-world coordination problems — mostly in spo
       AI tool that makes building decks faster and easier — intelligent gradients and backgrounds for presentation slides
     </td>
   </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/R10ForTheWin/DesktopNames/main/docs/icon.png" width="60"></td>
+    <td>
+      <strong><a href="https://github.com/R10ForTheWin/DesktopNames">DesktopNames</a></strong><br>
+      Mac menu bar app that lets you name your desktops and shows those names in Mission Control, with no system hacks needed
+    </td>
+  </tr>
 </table>
 
 ---
